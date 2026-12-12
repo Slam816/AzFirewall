@@ -6,7 +6,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: unzip -o "AzFirewall-Android (3).zip"
+      - run: unzip -o "AzFirewall-v4-Fixed.zip"
+
       - uses: actions/setup-java@v4
         with:
           java-version: '17'
