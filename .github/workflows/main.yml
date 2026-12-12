@@ -6,7 +6,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: unzip -o "AzFirewall-v4-Fixed.zip"
+      - run: unzip -o "AzFirewall-v5.zip"
+      
 
       - uses: actions/setup-java@v4
         with:
